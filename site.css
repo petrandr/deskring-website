@@ -16,7 +16,8 @@ svg{width:1.28em;height:1.28em;fill:none;stroke:currentColor;stroke-width:1.9;st
 .skip{position:absolute;z-index:5;left:1rem;top:-100px;background:white;padding:12px}
 .skip:focus{top:1rem}
 :focus-visible{outline:3px solid #166ed8;outline-offset:4px}
-header{background:white;position:sticky;top:0;z-index:2;border-bottom:1px solid #183d290d}
+header{background:white;position:sticky;top:0;z-index:2;border-bottom:1px solid #183d290d;transition:box-shadow .2s ease}
+header.scrolled{box-shadow:0 6px 24px #102e221f}
 .bar,.brand,nav,.button,.actions,.badge,footer .wrap,footer a{display:flex;align-items:center}
 .bar{height:var(--bar);justify-content:space-between}
 .brand{font-size:1.74rem;letter-spacing:-.055em;font-weight:700;gap:8px;color:#10271e}

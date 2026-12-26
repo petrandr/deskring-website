@@ -13,6 +13,10 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape' && $('#nav').classList.contains('open')){setMenu(false);menu.focus()}
 });
 
+const showShadow=()=>$('header').classList.toggle('scrolled',scrollY>4);
+addEventListener('scroll',showShadow,{passive:true});
+showShadow();
+
 const slides = [
   ['home-light','Your day at a glance','See who called, catch up on texts and dial your favorite contacts from the home screen.'],
   ['incoming','Answer from your desk','Pick up on your computer, silence the ringing or decline with a quick text.'],
