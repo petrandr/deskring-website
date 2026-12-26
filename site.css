@@ -28,7 +28,7 @@ nav a:hover,footer a:hover{color:var(--green)}
 .button{display:inline-flex;justify-content:center;gap:10px;border-radius:12px;font-weight:700;letter-spacing:-.015em;min-height:56px;padding:0 25px;font-size:1.06rem}
 .support{min-height:43px;border:1px solid #c9d8d1;border-radius:10px;font-size:.95rem;gap:8px;padding:0 16px}
 .support span{margin-left:-4px}
-.support svg{color:var(--green)}
+.support svg{color:#d5303e;fill:currentColor}
 .support:hover,.secondary:hover{background:#f5fcf7;border-color:#78af92}
 .toggle{display:none}
 .hero{background-color:#f8fbf6;background-image:linear-gradient(90deg,rgba(251,253,248,.86),rgba(249,254,248,.56) 33%,rgba(245,254,250,.1) 60%,transparent 85%),url(alpine.webp);background-size:100% 100%;background-position:center bottom;background-repeat:no-repeat;overflow:hidden}
