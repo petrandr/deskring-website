@@ -18,14 +18,15 @@ addEventListener('scroll',showShadow,{passive:true});
 showShadow();
 
 const slides = [
-  ['home-light','Your day at a glance','See who called, catch up on texts and dial your favorite contacts from the home screen.'],
-  ['incoming','Answer from your desk','Pick up on your computer, silence the ringing or decline with a quick text.'],
+  ['home-light','Your day at a glance','See who called, catch up on texts and dial your favorite contacts from the home screen. The sidebar shows your phone’s battery.'],
+  ['incoming','Answer from your desk','Pick up on your computer, silence the ringing or decline with a quick text. Use your own ringtone if you like.'],
   ['call','Talk hands-free','Use your computer’s microphone and speakers. Mute, put a call on hold or open the keypad while you talk.'],
-  ['calls','Calls and reminders','Missed calls stay on your list until you call back. Set a reminder and Deskring clears it once you’ve spoken.'],
+  ['calls','Calls and reminders','Missed calls stay on your list until you call back. Set a reminder and Deskring clears it once you’ve spoken. Contacts keep the photos they have on your phone.'],
   ['keypad','Dial a number','Use the keypad to dial a new number through your phone, or call someone from your contacts.'],
   ['messages','Text messages','Read and send SMS with your keyboard. Messages you open on your desktop are marked as read on your phone.'],
   ['notifications','Android notifications','Pair KDE Connect on Android over your local network to see, dismiss and reply to supported notifications.'],
-  ['lock','Privacy and quiet time','Lock Deskring with a passcode to hide your messages and contacts while you’re away. You can still answer incoming calls. Turn on Do not disturb for a while or set a daily schedule.'],
+  ['meetings','Quiet during meetings','Silent or Do not disturb can turn on by itself while you’re in a meeting. Deskring follows the calendar on your computer, and tells you afterwards who called. You can also switch them on yourself, or set a daily schedule.'],
+  ['lock','Privacy','Lock Deskring with a passcode to hide your messages and contacts while you’re away. You can still answer incoming calls. It can also lock itself or clear your phone’s data when the phone disconnects.'],
   ['home-dark','Light and dark modes','Choose your preferred appearance during setup.']
 ];
 let position=0, selected=3;
@@ -109,7 +110,7 @@ slide.onclick=e=>{
     stage.scrollTop=slide.height*y-stage.clientHeight/2;
   }
 };
-const panels=[3,5,6,7,8];
+const panels=[3,5,6,7,8,9];
 function chooseFeature(index){
   selected=index;
   document.querySelectorAll('.feature').forEach((item,i)=>{
@@ -127,7 +128,7 @@ for(const index of panels){
   button.textContent=slides[index][1];
   copy.id='about-'+index;
   button.setAttribute('aria-controls',copy.id);
-  copy.textContent=index===3?'Take calls through your computer’s mic and speakers. Your music pauses during calls. Set reminders for missed calls and Deskring clears them once you’ve spoken.':slides[index][2];
+  copy.textContent=index===3?'Take calls through your computer’s mic and speakers, with your own ringtone. Your music pauses during calls. Set reminders for missed calls and Deskring clears them once you’ve spoken.':slides[index][2];
   button.onclick=()=>chooseFeature(index);
   item.append(button,copy);
   $('#options').append(item);
