@@ -17,6 +17,11 @@ const showShadow=()=>$('header').classList.toggle('scrolled',scrollY>4);
 addEventListener('scroll',showShadow,{passive:true});
 showShadow();
 
+// Counts a click in the visit statistics. Does nothing when GoatCounter is blocked.
+function countClick(name){
+  try{window.goatcounter?.count?.({path:name,title:name,event:true})}catch{ /* Never get in the way of the page. */ }
+}
+
 const slides = [
   ['home-light','Your day at a glance','See who called, catch up on texts and dial your favorite contacts from the home screen. The sidebar shows your phone’s battery.'],
   ['incoming','Answer from your desk','Pick up on your computer, silence the ringing or decline with a quick text. Use your own ringtone if you like.'],
@@ -76,6 +81,7 @@ function openTour(index){
 }
 const demo=$('#demo'), video=$('#demo-video');
 $('#start').onclick=()=>{
+  countClick('tour');
   demo.showModal();
   video.currentTime=0;
   video.play().catch(()=>{ /* The controls are there to start it by hand. */ });
@@ -202,6 +208,8 @@ document.querySelectorAll('.copycmd').forEach(button=>{
     clearCopy();
     const code=document.getElementById(button.dataset.copy);
     const command=code.textContent;
+    // The command that adds the source is only half of an install, so it isn't counted.
+    if(button.dataset.copy==='command')countClick('copy-install-'+$('#distro').value);
     try{
       await navigator.clipboard.writeText(command);
       if(command!==code.textContent)return;
@@ -220,6 +228,7 @@ $('#distro').onchange=()=>{
   refreshInstall();
 };
 $('#methods').onchange=refreshInstall;
+$('#download').addEventListener('click',()=>countClick('download-'+$('#distro').value));
 refreshInstall();
 // Repository setup works even when release metadata is unavailable.
 async function checkRelease(){
