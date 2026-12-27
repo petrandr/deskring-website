@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfdf9">
+  <title>How to answer phone calls on Linux | Deskring</title>
+  <meta name="description" content="Answer and make your smartphone’s calls on a Linux computer over Bluetooth, using its microphone and speakers. Setup steps and fixes for calls with no sound.">
+  <meta property="og:title" content="How to answer phone calls on Linux">
+  <meta property="og:description" content="Answer and make your smartphone’s calls on a Linux computer over Bluetooth, using its microphone and speakers. Setup steps and fixes for calls with no sound.">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://deskring.app/answer-phone-calls-on-linux/">
+  <meta property="og:url" content="https://deskring.app/answer-phone-calls-on-linux/">
+  <meta property="og:image" content="https://deskring.app/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Your phone, on your desktop: Deskring on Linux with an incoming call">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/site.css?v=guide1">
+  <script defer src="/guide.js?v=1"></script>
+  <script async src="https://gc.zgo.at/count.v5.js" data-goatcounter="https://petrandr.goatcounter.com/count" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "How to answer phone calls on Linux",
+    "description": "Answer and make your smartphone’s calls on a Linux computer over Bluetooth, using its microphone and speakers. Setup steps and fixes for calls with no sound.",
+    "url": "https://deskring.app/answer-phone-calls-on-linux/",
+    "image": "https://deskring.app/share.png",
+    "author": {"@type": "Person", "name": "Petros Andreou", "url": "https://www.petrosandreou.com/"}
+  }
+  </script>
+</head>
+<body id="top">
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M20.5 5.5a5.35 5.35 0 0 0-7.5 0l-1 1-1-1a5.35 5.35 0 0 0-7.5 7.6L12 21l8.5-7.9a5.4 5.4 0 0 0 0-7.6Z"/></symbol>
+  <symbol id="get" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/icon.svg" alt="" width="44" height="44">Deskring</a>
+    <nav id="nav" aria-label="Main"><a href="/#features">Features</a><a href="/#install">Installation</a><a href="/#faq">FAQ</a><a href="https://github.com/petrandr/deskring" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a></nav>
+    <a class="support button" href="https://ko-fi.com/petrosandreou" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg>Support<span> Deskring</span></a>
+    <button class="toggle" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><svg><use href="#menu"/></svg></button>
+  </div>
+</header>
+<main id="main" class="guide">
+  <div class="guide-top"><div class="wrap">
+    <div class="eyebrow"><a href="/">Deskring</a> guide</div>
+    <h1>How to answer phone calls on Linux</h1>
+    <p>Your computer can work like the hands-free system in a car. Your smartphone stays in your pocket, and you talk through the computer’s microphone and speakers.</p>
+    <a href="/#install" class="button primary"><svg aria-hidden="true"><use href="#get"/></svg>Get Deskring</a>
+  </div></div>
+  <article class="wrap">
+    <p>Linux already has the Bluetooth parts for this. What most desktops lack is an app that shows who’s calling and lets you answer. This guide uses <a href="/">Deskring</a>, a free and open source app that does that. We make it, so we also list what it can’t do and when KDE Connect is the better choice.</p>
+
+    <h2>What you need</h2>
+    <ul>
+      <li><strong>A Linux computer with Bluetooth.</strong> There are packages for Ubuntu 24.04 and 26.04, Debian 13, Fedora 43 or newer, openSUSE Tumbleweed, Arch Linux and Manjaro. Calls with a real phone have been tested only on Ubuntu so far.</li>
+      <li><strong>An Android phone.</strong> You don’t need to install anything on it for calls and texts. iPhone support is experimental: in an early test, the caller’s audio didn’t reach the computer.</li>
+      <li><strong>A microphone and speakers.</strong> The ones built into a laptop are fine.</li>
+    </ul>
+
+    <h2>Set it up</h2>
+    <ol>
+      <li><strong>Install Deskring.</strong> <a href="/#install">Choose your Linux distribution</a> and copy the commands into a terminal. Updates then arrive with the rest of your system. On Arch Linux and Manjaro, you download the package instead.</li>
+      <li><strong>Open Bluetooth settings on your phone</strong> and leave them on the screen.</li>
+      <li><strong>Open Deskring</strong> and follow the setup. It finds your phone and pairs with it.</li>
+      <li><strong>Allow access on your phone</strong> to contacts, call history and messages. This is how Deskring shows names instead of just numbers.</li>
+      <li><strong>Log out of Linux and back in once,</strong> so that calls can use the built-in microphone. On Ubuntu 24.04, restart the computer instead.</li>
+    </ol>
+    <p class="aside"><strong>On Ubuntu 24.04,</strong> Deskring changes how the whole computer handles Bluetooth calls, and the microphones of Bluetooth headsets may stop working. Removing Deskring and restarting undoes this.</p>
+
+    <h2>Answer a call</h2>
+    <p>When your phone rings, a window opens on your computer with the caller’s name. Choose <strong>Answer</strong> and start talking. You can also reject the call, silence the ringing, or decline with a text message.</p>
+    <div class="shots">
+      <figure><img src="/incoming.png" width="720" height="1146" alt="Deskring showing an incoming call, with Reject, Answer, Decline with a message and Silence ringing" loading="lazy"><figcaption>A call comes in</figcaption></figure>
+      <figure><img src="/call.png" width="720" height="1180" alt="A call in progress in Deskring, with Mute, Keypad, Hold and Hang up" loading="lazy"><figcaption>During the call</figcaption></figure>
+    </div>
+    <p>During the call, you can mute your microphone, put the call on hold or open the keypad for menus such as “press 1 for sales”. Music playing on the computer pauses and continues afterwards.</p>
+    <p><strong>To make a call,</strong> choose a contact or a recent call, or dial the number on the keypad. It goes through your phone, so it uses your usual number and mobile plan.</p>
+    <p><strong>Keep Deskring running to get calls.</strong> You can close its window, but don’t choose Quit. Turn on Start at login in Preferences and it opens by itself.</p>
+
+    <h2>If something doesn’t work</h2>
+    <h3>The call has no sound on the computer</h3>
+    <p>The phone may have kept the sound for itself, which often happens when you start or answer the call on the phone. On the phone’s call screen, open Audio or Bluetooth and choose your computer.</p>
+    <h3>The other person can’t hear you</h3>
+    <p>Check that the microphone isn’t muted and that the right one is chosen at the bottom of the call window. If you’ve just installed Deskring, log out of Linux and back in once.</p>
+    <h3>The sound breaks up with Bluetooth headphones</h3>
+    <p>Some Bluetooth adapters can’t handle the phone and headphones at the same time. Use the computer’s own speakers and microphone for calls, or try a second Bluetooth adapter for the headphones.</p>
+    <h3>The phone won’t connect</h3>
+    <p>Your phone works with one computer at a time, so quit Deskring on any other computer. On Arch Linux, Bluetooth is off until you turn it on:</p>
+    <div class="terminal"><code>sudo systemctl enable --now bluetooth</code></div>
+    <p>Still stuck? Read the <a href="https://github.com/petrandr/deskring/blob/main/docs/guide.md" target="_blank" rel="noopener noreferrer">full guide</a> or <a href="https://github.com/petrandr/deskring/issues/new/choose" target="_blank" rel="noopener noreferrer">report a problem</a>.</p>
+
+    <h2>Deskring or KDE Connect?</h2>
+    <p>KDE Connect is a popular way to link a phone with Linux. It tells you who’s calling, but you still pick up the phone to talk. The two apps are good at different things:</p>
+    <div class="table" tabindex="0" role="region" aria-label="Deskring and KDE Connect compared"><table>
+      <thead><tr><th scope="col">With an Android phone</th><th scope="col">Deskring</th><th scope="col">KDE Connect</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">See who’s calling</th><td>Yes</td><td>Yes</td></tr>
+        <tr><th scope="row">Answer and talk on the computer</th><td>Yes</td><td>No</td></tr>
+        <tr><th scope="row">Read and send SMS</th><td>Yes</td><td>Yes</td></tr>
+        <tr><th scope="row">See phone notifications</th><td>Yes, with the KDE Connect app on the phone</td><td>Yes</td></tr>
+        <tr><th scope="row">Share files</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">App needed on the phone</th><td>Only for notifications</td><td>Yes</td></tr>
+      </tbody>
+    </table></div>
+    <p>If you mainly want to send files between your phone and computer, use KDE Connect. If you want to take calls at your desk, use Deskring. If you use Deskring for your phone’s notifications, quit KDE Connect on the computer, as the two can’t run at the same time.</p>
+
+    <h2>Is it private?</h2>
+    <p>Calls go directly between your phone and your computer over Bluetooth. Deskring has no account and uses no server. Your contacts, messages and call history stay in memory and aren’t saved to disk. What it does save, such as your settings, reminders to call back and any calls you record, stays in your own account on the computer.</p>
+
+    <div class="guide-end"><h2>Try it on your next call</h2><p>Deskring is free. Your mobile plan’s usual rates apply to calls and texts.</p><a href="/#install" class="button primary"><svg aria-hidden="true"><use href="#get"/></svg>Get Deskring</a></div>
+  </article>
+</main>
+<footer><div class="wrap">
+  <a class="brand" href="/"><img src="/icon.svg" width="34" height="34" alt="">Deskring</a><span>© 2026 <a href="https://www.petrosandreou.com/" style="display:inline;font-weight:inherit;text-decoration:underline;text-underline-offset:3px" target="_blank" rel="noopener noreferrer">Petros Andreou</a> · This website counts visits without cookies.</span>
+  <a href="https://ko-fi.com/petrosandreou" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#heart"/></svg>Support on Ko-fi</a>
+</div></footer>
+</body>
+</html>
