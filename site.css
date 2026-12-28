@@ -194,3 +194,5 @@ html:has(dialog[open]){overflow:hidden}
 .guide tbody th{font-weight:400;color:var(--muted)}
 .guide-end{background:#f0f8f2;border-radius:20px;padding:clamp(24px,4vw,40px);margin-top:50px}
 .guide article .guide-end h2{margin-top:0}
+#notice.warning{border:2px solid #c9701c;border-radius:10px;background:#fff4e3;color:#5c3a0c;padding:16px 18px}
+#notice.warning strong{display:block;margin-bottom:6px;color:#8a3d05;font-size:1.1em}

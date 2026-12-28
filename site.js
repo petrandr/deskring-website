@@ -155,7 +155,8 @@ const distros={
   debian:{...deb,repository:aptSource()},
   older:{...deb,repository:aptSource('deskring-ubuntu24.04.sources'),
     file:'deskring_VERSION.ubuntu24.04_all.deb',match:/^deskring_[0-9][\w.+~-]*\.ubuntu24\.04_all\.deb$/,
-    note:'On Ubuntu 24.04, Deskring switches system-wide Bluetooth calls to oFono. Bluetooth headset microphones may stop working. Removing Deskring and restarting reverses this change.',
+    warning:'Deskring turns off the microphones of Bluetooth headsets and earbuds on Ubuntu 24.04.',
+    note:'This affects every app, online meetings too, for as long as Deskring is installed, even when it is not running. You still hear sound in them. The computer’s own microphone and wired or USB headsets keep working. To undo it, remove Deskring and restart. Ubuntu 26.04 does not have this limit.',
     after:'Restart your computer after installation, then open Deskring.'},
   fedora:{...rpm,repository:['sudo dnf config-manager addrepo --from-repofile='+rpmSource,'sudo dnf install deskring']},
   suse:{...rpm,repository:['sudo zypper addrepo --refresh '+rpmSource,'sudo zypper install deskring'],
@@ -185,6 +186,12 @@ function refreshInstall(){
   const note=cfg.note||(!useRepo&&cfg.directNote)||'';
   $('#notice').hidden=!note;
   $('#notice').textContent=note;
+  $('#notice').classList.toggle('warning',Boolean(cfg.warning));
+  if(cfg.warning){
+    const title=document.createElement('strong');
+    title.textContent='Warning: '+cfg.warning;
+    $('#notice').prepend(title);
+  }
   $('#post').textContent=cfg.after||'Open Deskring from your applications menu.';
   clearCopy();
   if(useRepo){
